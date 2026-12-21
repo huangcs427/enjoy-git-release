@@ -7,7 +7,7 @@
 <p align="center">让日常 Git 操作更直观。</p>
 
 <p align="center">
-  <strong>简体中文</strong> · <a href="README.zh-HK.md">繁體中文</a> · <a href="README.en.md">English</a>
+  <strong>简体中文</strong> · <a href="README.zh-HK.md">繁體中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
   <a href="https://github.com/huangcs427/enjoy-git-release/issues">反馈问题</a>
 </p>
 
-Enjoy Git 是一款面向 **macOS、Windows 和 Linux** 的桌面 Git 客户端，提供简体中文、繁體中文与英文界面以及深浅色主题。它将代码差异审阅、分支提交图、Worktree 并行开发、多模式冲突解决，以及内置终端和 SSH / SFTP 工具整合在同一套本地优先的工作区中。
+Enjoy Git 是一款面向 **macOS、Windows 和 Linux** 的桌面 Git 客户端，提供简体中文、繁體中文、英文与日文界面以及深浅色主题。它将代码差异审阅、分支提交图、Worktree 并行开发、多模式冲突解决，以及内置终端和 SSH / SFTP 工具整合在同一套本地优先的工作区中。
 
 ![简体中文浅色界面：分支提交图、提交详情与代码差异](docs/images/history-zh-CN.png)
 
@@ -222,8 +222,8 @@ Git Worktree 让同一个仓库的不同分支各自拥有独立的工作目录�
 
 ## 语言、外观与数据隐私
 
-- **多语言与深浅色主题**：支持简体中文、繁體中文和 English，提供浅色、深色（含「经典」「清晰」两种边框风格）和跟随系统外观。
-- **数据与隐私**：所有仓库、项目信息、应用设置与本地日志均存储在你的设备上，不会自动上传；密码、Token 和 API Key 通过操作系统安全能力加密保存。详情请参阅 [隐私政策](https://enjoygit.com/privacyPolicy.html)。
+- **多语言与深浅色主题**：支持简体中文、繁體中文、English 和日本語，提供浅色、深色（含「经典」「清晰」两种边框风格）和跟随系统外观。
+- **数据与隐私**：所有仓库、项目信息、应用设置与本地日志均存储在你的设备上，不会自动上传；密码、Token 和 API Key 通过操作系统安全能力加密保存。应用会发送匿名每日活跃统计。详情请参阅 [隐私政策](https://enjoygit.com/privacyPolicy.html)。
 
 <details>
 <summary>查看深色主题界面</summary>

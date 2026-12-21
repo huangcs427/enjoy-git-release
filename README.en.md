@@ -7,7 +7,7 @@
 <p align="center">A clearer view of your everyday Git workflow.</p>
 
 <p align="center">
-  <a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文</a> · <strong>English</strong>
+  <a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
   <a href="https://github.com/huangcs427/enjoy-git-release/issues">Report an issue</a>
 </p>
 
-Enjoy Git is a desktop Git client for **macOS, Windows, and Linux** with Simplified Chinese, Traditional Chinese, and English interfaces plus light and dark themes. It brings diff review, commit graphs, Git worktrees, multi-mode conflict resolution, and integrated terminal / SSH / SFTP tooling together in a local-first workspace.
+Enjoy Git is a desktop Git client for **macOS, Windows, and Linux** with Simplified Chinese, Traditional Chinese, English, and Japanese interfaces plus light and dark themes. It brings diff review, commit graphs, Git worktrees, multi-mode conflict resolution, and integrated terminal / SSH / SFTP tooling together in a local-first workspace.
 
 ![English light theme: branch graph, commit details, and code changes](docs/images/history-en.png)
 
@@ -222,8 +222,8 @@ Compose repository-scoped pipelines combining local commands, SFTP uploads (with
 
 ## Language, appearance & privacy
 
-- **Languages & themes**: Available in Simplified Chinese, Traditional Chinese, and English, with light, dark (supporting Classic and Clear border styles), and system themes.
-- **Data & privacy**: Repository files, project metadata, settings, and logs stay on your device and are not automatically uploaded. Passwords, tokens, and API keys are encrypted via OS security storage. See the [Privacy Policy](https://enjoygit.com/privacyPolicy.html) for details.
+- **Languages & themes**: Available in Simplified Chinese, Traditional Chinese, English, and Japanese, with light, dark (supporting Classic and Clear border styles), and system themes.
+- **Data & privacy**: Repository files, project metadata, settings, and logs stay on your device and are not automatically uploaded. Passwords, tokens, and API keys are encrypted via OS security storage. The app sends anonymous daily active statistics. See the [Privacy Policy](https://enjoygit.com/privacyPolicy.html) for details.
 
 <details>
 <summary>View the dark theme</summary>
